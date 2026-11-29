@@ -38,10 +38,11 @@ Run `Billy Patcher.exe` again and hit **UNINSTALL**. Anything the patcher replac
 - If the HD texture download fails, just hit **INSTALL** again.
 - If the patcher window won't open, the `scripts` folder has PowerShell versions of install and uninstall.
 
-### Things to note
+## Things to note
+
 Some features are not fully finished and generally this mod should be considered playable but in a beta state.
 
-Credits and attribution:
+## Credits and attribution:
 
 AI CONTENT DISCLOSURE: A majority of code was AI generated and therefore may be terrible an not optimized. Most art assets were pulled in from various sources and cosmetics were poorly set up by a blender noob.
 
