@@ -1,4 +1,4 @@
-# Billy Patcher
+<p align="center"><img src="Billy Patcher Logo.png" alt="Billy Patcher" width="800"></p>
 
 A mod for the PC version of Billy Hatcher and the Giant Egg.
 
